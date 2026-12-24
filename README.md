@@ -1,48 +1,51 @@
-# Professional Portfolio
+# Ismail Hossain — Professional Portfolio
 
-A responsive, single-page professional portfolio starter built with HTML, CSS, and vanilla JavaScript. It uses a dark editorial visual style, responsive layouts, accessible navigation, and clearly marked content placeholders.
+A responsive professional portfolio for **Ismail Hossain**, System & Network Administrator and Wazuh Ambassador. Built with HTML, CSS, and vanilla JavaScript.
+
+## Website sections
+
+- Professional introduction and summary
+- System administration, network infrastructure, cybersecurity, and IT operations expertise
+- Professional experience
+- Education and professional training
+- Certifications
+- Community involvement, interpersonal skills, and languages
+- Contact details and external profile links
 
 ## Preview locally
 
-1. Clone or download this repository.
-2. Open \`index.html\` in a browser.
+Open \`index.html\` in a modern web browser. No build tools or package installation are required.
 
-No build tools or package installation are required.
+## Personalization still to complete
 
-## Personalize your portfolio
-
-Search the project for square-bracket placeholders such as \`[Your Name]\`, \`[Professional Title]\`, and replace them with your own information.
-
-### Before publishing
-
-- [ ] Replace your name, professional title, location, and introduction.
-- [ ] Add a real profile photo. Replace the visual placeholder in the hero section with an image element and add your image under an \`assets/\` folder.
-- [ ] Replace the expertise cards with your actual services, skills, and tools.
-- [ ] Add real project descriptions, technologies, and project/repository URLs.
-- [ ] Add your work history, education, and certifications.
-- [ ] Replace the sample email address and social profile links.
-- [ ] Update the page title and meta description in \`index.html\`.
-- [ ] Check every link and test the site on mobile and desktop.
+- [ ] Add a professional headshot in place of the profile-photo placeholder.
+- [ ] Add the exact LinkedIn profile URL.
+- [ ] Review contact details before making the repository public.
+- [ ] Optionally add selected project case studies, screenshots, and repository/demo links.
+- [ ] Check all links and test on mobile and desktop.
 
 ## Publish with GitHub Pages
 
-1. Open the repository on GitHub.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch **main** and folder **/(root)**, then save.
-5. Wait for GitHub Pages to finish deploying.
+1. Open this repository on GitHub and go to **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch **main** and folder **/(root)**, then save.
+4. Wait for GitHub Pages to finish deploying.
 
-For this repository, the expected project-site URL is:
+Expected project-site URL:
 
 https://ismailofficial24.github.io/Ismail.professional-portfolio/
 
-The URL will work after GitHub Pages is enabled and the deployment succeeds.
+This URL becomes active after GitHub Pages is enabled and deployment succeeds.
 
 ## Project structure
 
-- \`index.html\` — page content and sections
-- \`styles.css\` — layout, colors, typography, and responsive styling
+- \`index.html\` — portfolio content and sections
+- \`styles.css\` — visual design and responsive layout
 - \`script.js\` — mobile navigation and current footer year
+
+## Privacy note
+
+This public portfolio includes professional contact information. References and third-party contact details are intentionally not published; references can be provided upon request.
 
 ## License
 
